@@ -1,3 +1,11 @@
+#### Requirements
+
+This implementation requires a CUDA capable GPU and the NVIDIA CUDA Toolkit
+
+https://developer.nvidia.com/cuda-zone
+
+The following libraries are also required: `OpenCV`, `Eigen`, `Boost` and `googletest`
+
 #### Instructions
 
 Install dependencies. The following assumes you have an environment variable `MY_WORKSPACE` pointing to your workspace.

@@ -1,5 +1,3 @@
-#### Requirements
-
 This implementation requires a CUDA capable GPU and the NVIDIA CUDA Toolkit
 
 https://developer.nvidia.com/cuda-zone

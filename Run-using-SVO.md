@@ -14,4 +14,4 @@ Please refer to the documentation for instructions on how to build and run the c
 
 The ROS node running the REMODE pipeline subscribes to the topic
 
-  /svo/dense_input
+    /svo/dense_input

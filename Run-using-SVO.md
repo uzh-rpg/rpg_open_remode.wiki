@@ -12,3 +12,6 @@ Please refer to the documentation for instructions on how to build and run the c
 
 > __NOTE__: please make sure you read the license conditions accompanying the source code.
 
+The ROS node running the REMODE pipeline subscribes to the topic
+
+  /svo/dense_input

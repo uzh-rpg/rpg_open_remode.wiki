@@ -1,6 +1,10 @@
 > __NOTE__: please feel free to contribute to the REMODE wiki.
 
-### Instructions
+### Installation
 
 * [Build REMODE](wiki/Build-REMODE)
-* [Run REMODE](wiki/Test)
+
+### Running REMODE
+
+* [Run on the test dataset](wiki/Test)
+* [Run using SVO](wiki/Run-Using-SVO)

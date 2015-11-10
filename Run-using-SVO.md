@@ -15,3 +15,13 @@ Please refer to the documentation for instructions on how to build and run the c
 The ROS node running the REMODE pipeline subscribes to the topic
 
     /svo/dense_input
+
+You can learn the details about the message format from the files `depthmap_node.cpp` and `test/publish_dataset.cpp`.
+
+SVO publishes the `/svo/dense_input` topic if you specify the following in the SVO launch file:
+
+    <!-- Dense Input -->
+    <param name="publish_dense_input" value="True" />
+    <param name="publish_every_nth_dense_input" value="5" />
+
+The latter parameter controls the frequency the `/svo/dense_input` topic is published, in this case once over five processed frames.

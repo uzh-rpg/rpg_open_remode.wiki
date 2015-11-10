@@ -1,4 +1,4 @@
-#### Instructions
+#### Dependencies
 
 Install dependencies. The following assumes you have an environment variable `MY_WORKSPACE` pointing to your workspace.
 

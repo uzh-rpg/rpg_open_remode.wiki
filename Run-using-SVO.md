@@ -32,6 +32,6 @@ Launch the REMODE node using a launch file containing the camera calibration par
 
     roslaunch open_remode bluefox_25001262.launch
 
-The REMODE node publishes the resulting depthmap as a 32FC1 image. You can visualize it by running `rqt_image_view` and selecting the `/depth` topic:
+The REMODE node publishes the resulting depthmap as a 32FC1 image. You can visualize it by running `rqt_image_view` and selecting the `remode/depth` topic:
 
     rqt_image_view

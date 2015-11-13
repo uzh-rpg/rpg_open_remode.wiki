@@ -25,3 +25,13 @@ SVO publishes the `/svo/dense_input` topic if you specify the following in the S
     <param name="publish_every_nth_dense_input" value="5" />
 
 The latter parameter controls the frequency the `/svo/dense_input` topic is published, in this case once over five processed frames.
+
+Start the camera stream, run and initialize SVO (please refer to the SVO wiki).
+
+Launch the REMODE node using a launch file containing the camera calibration parameters. For instance:
+
+    roslaunch open_remode bluefox_25001262.launch
+
+The REMODE node publishes the resulting depthmap as a 32FC1 image. You can visualize it by running `rqt_image_view` and selecting the `/depth` topic:
+
+    rqt_image_view

@@ -2,6 +2,7 @@
 
 ### Installation
 
+* [Requirements](wiki/Requirements)
 * [Build REMODE](wiki/Build-REMODE)
 
 ### Running REMODE

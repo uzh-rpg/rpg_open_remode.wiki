@@ -55,4 +55,4 @@ controls the taking of reference frames: in the example, if the number of conver
 
 The REMODE node publishes the resulting depthmap as a 32FC1 image. You can visualize it by running `rqt_image_view` and selecting the `remode/depth` topic:
 
-    rqt_image_view
+    rosrun image_view image_view image:=/remode/depth

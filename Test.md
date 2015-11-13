@@ -34,7 +34,7 @@ For the ROS build, a launch file is provided to start the REMODE ROS node. Updat
 
 The REMODE node publishes the resulting depthmap as a 32FC1 image. You can visualize it by running `rqt_image_view` and selecting the `remode/depth` topic:
 
-    rqt_image_view
+    rosrun image_view image_view image:=/remode/depth
     
 A node is provided to publish the test dataset. Run it by executing
 

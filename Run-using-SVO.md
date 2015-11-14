@@ -53,6 +53,6 @@ The parameter
 
 controls the taking of reference frames: in the example, if the number of converged measurements is at least 30% of the image pixels, the REMODE node publishes the current depth estimation and takes a new reference image.
 
-The REMODE node publishes the resulting depthmap as a 32FC1 image. You can visualize it by running `rqt_image_view` and selecting the `remode/depth` topic:
+The REMODE node publishes the resulting depthmap as a 32FC1 image. You can visualize it by running `image_view` and subscribing to the `remode/depth` topic:
 
     rosrun image_view image_view image:=/remode/depth

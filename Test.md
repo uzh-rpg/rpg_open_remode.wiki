@@ -39,7 +39,7 @@ The REMODE node publishes the resulting depthmap as a 32FC1 image. You can visua
 A point cloud is also published for every reference frame. You can visualize it in RVIZ, by subscribing to the topic `remode/pointcloud`. The file `open_remode.rviz` is a simple RVIZ configuration. Run RVIZ as follows:
 
     rosrun rviz rviz -d $MY_CATKIN_WORKSPACE/src/rpg_open_remode/open_remode.rviz
-    
+
 A node is provided to publish the test dataset. Run it by executing
 
     rosrun open_remode dataset_publisher

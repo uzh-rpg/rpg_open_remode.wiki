@@ -32,7 +32,7 @@ For the ROS build, a launch file is provided to start the REMODE ROS node. Updat
     source cd $MY_CATKIN_WORKSPACE/devel/setup.sh
     roslaunch open_remode dataset.launch
 
-The REMODE node publishes the resulting depthmap as a 32FC1 image. You can visualize it by running `rqt_image_view` and selecting the `remode/depth` topic:
+The REMODE node publishes the resulting depthmap as a 32FC1 image. You can visualize it by running `image_view` and subscribing to the `remode/depth` topic:
 
     rosrun image_view image_view image:=/remode/depth
     

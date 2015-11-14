@@ -6,3 +6,8 @@ If you have more than one CUDA-capable GPUs in your system, you can specify whic
 By default, the GPU identified by ID 0 is used.
 
 You can target the compute capability of your CUDA device by specifying `arch=compute_xx,code=sm_x` in the `CUDA_NVCC_FLAGS`.
+
+For instance, with a QuadroK2000M, add the following flags in your `CMakeLists.txt` file:
+
+    list(APPEND CUDA_NVCC_FLAGS -arch=sm_30)
+    list(APPEND CUDA_NVCC_FLAGS -gencode arch=compute_30,code=sm_30)

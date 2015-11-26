@@ -24,7 +24,7 @@ You can now run REMODE on the test data. Specify the path to the test data:
 
 In case you did not build the ROS node, just execute the following:
 
-    cd $MY_WORKSPACE/rpg_open_remode/build
+    cd $MY_WORKSPACE/rpg_open_remode/bin
     ./dataset_main
     
 For the ROS build, a launch file is provided to start the REMODE ROS node. Update your ROS package path and launch the REMODE node:

@@ -10,7 +10,7 @@ Specify the path to the test data by setting the environment variable
 
 If you built without ROS, just execute
 
-    cd $MY_WORKSPACE/rpg_open_remode/build
+    cd $MY_WORKSPACE/rpg_open_remode/bin
     ./all_tests
     
 Otherwise

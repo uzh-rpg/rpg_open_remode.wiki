@@ -34,7 +34,9 @@ Build the library and the tests:
     cmake -DGTEST_ROOT=$MY_WORKSPACE/googletest/install -DBUILD_ROS_NODE=OFF ..
     make
     
-#### Build the ROS node (using catkin)
+#### Build the ROS node (requires SVO)
+
+> __NOTE__: the REMODE ROS node currently depends on a message type defined in SVO. Please refer to github.com/uzh-rpg/rpg_svo/wiki for instructions on how to build SVO.
 
 Assuming that the environment variable `MY_CATKIN_WORKSPACE` points to your Catkin workspace, clone the repository:
 

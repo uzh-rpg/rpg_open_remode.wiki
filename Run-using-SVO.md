@@ -6,9 +6,9 @@ http://rpg.ifi.uzh.ch/docs/ICRA14_Forster.pdf
 
 An open source implementation is available here:
 
-https://github.com/uzh-rpg/rpg_svo
+https://github.com/pizzoli/rpg_svo.git
 
-Please refer to the documentation for instructions on how to build and run the code.
+Please refer to the wiki in https://github.com/uzh-rpg/rpg_svo/wiki for instructions on how to build and run the code.
 
 > __NOTE__: please make sure you read the license conditions accompanying the source code.
 

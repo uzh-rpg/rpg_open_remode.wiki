@@ -64,3 +64,21 @@ A point cloud is also published for every reference frame. You can visualize it 
 
 ### Example: run the SVO - REMODE pipeline on a ROS bag file
 
+Download the dataset from http://rpg.ifi.uzh.ch/datasets/px4_2_fly_over_debris.bag
+
+Launch SVO with the proper parameters
+> __NOTE__: the parameters are available from the SVO fork https://github.com/pizzoli/rpg_svo.git 
+
+    roslaunch svo_ros px4_2.launch
+
+Launch REMODE
+
+    roslaunch open_remode px4_2.launch
+
+Run RVIZ
+
+    rosrun rviz rviz -d $MY_CATKIN_WORKSPACE/src/rpg_open_remode/open_remode.rviz
+
+Play the dataset in the `px4_2_fly_over_debris.bag` file (the test bag file you just downloaded).
+
+You should be able to see in RVIZ the images from the camera (mounted down-looking on a micro aerial vehicle), the image features tracked by SVO to estimate the camera pose, the depth maps computed by REMODE and the accumulated point cloud.

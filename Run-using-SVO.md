@@ -62,5 +62,5 @@ A point cloud is also published for every reference frame. You can visualize it 
     rosrun rviz rviz -d $MY_CATKIN_WORKSPACE/src/rpg_open_remode/open_remode.rviz
 
 
-## Example: run the SVO - REMODE pipeline on a ROS bag
+### Example: run the SVO - REMODE pipeline on a ROS bag file
 

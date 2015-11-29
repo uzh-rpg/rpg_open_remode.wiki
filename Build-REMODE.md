@@ -36,7 +36,11 @@ Build the library and the tests:
     
 #### Build the ROS node (requires SVO)
 
-> __NOTE__: the REMODE ROS node currently depends on a message type defined in SVO. Please refer to https://github.com/uzh-rpg/rpg_svo/wiki for instructions on how to build SVO.
+> __NOTE__: the REMODE ROS node currently depends on a message type defined in SVO. 
+
+
+1. Clone SVO from this fork: https://github.com/pizzoli/rpg_svo.git
+2. Refer to https://github.com/uzh-rpg/rpg_svo/wiki for instructions on how to build SVO.
 
 Assuming that the environment variable `MY_CATKIN_WORKSPACE` points to your Catkin workspace, clone the repository:
 

@@ -43,3 +43,7 @@ A point cloud is also published for every reference frame. You can visualize it 
 A node is provided to publish the test dataset. Run it by executing
 
     rosrun open_remode dataset_publisher
+
+The topic `/remode/convergence` shows the convergence status for the reference image: blue pixels identify converged measurements. You can display it by executing 
+
+    rosrun image_view image_view image:=/remode/convergence

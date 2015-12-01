@@ -9,7 +9,7 @@ Specify the path to the test data by setting the environment variable
     export RMD_TEST_DATA_PATH=$MY_WORKSPACE/rpg_open_remode/test_data
 
 ### Run the tests
-#### Plain CMake (no catkin)
+#### Run the tests without ROS (no catkin)
 If you built without catkin, just execute
 
     cd $MY_WORKSPACE/rpg_open_remode/bin

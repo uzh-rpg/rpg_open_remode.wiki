@@ -15,7 +15,7 @@ If you built without catkin, just execute
     cd $MY_WORKSPACE/rpg_open_remode/bin
     ./all_tests
     
-### Run the tests with ROS
+#### Run the tests with ROS
 If you built the ROS node, then the tests can be run by executing
 
     rosrun rpg_open_remode all_tests

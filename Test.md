@@ -8,25 +8,25 @@ Specify the path to the test data by setting the environment variable
 
     export RMD_TEST_DATA_PATH=$MY_WORKSPACE/rpg_open_remode/test_data
 
-If you built without ROS, just execute
+## Run the tests
+### Plain CMake (no catkin)
+If you built without catkin, just execute
 
     cd $MY_WORKSPACE/rpg_open_remode/bin
     ./all_tests
     
-Otherwise
+## Run the tests with ROS
 
-    cd $MY_CATKIN_WORKSPACE/devel/lib/open_remode
-    ./all_tests
+    rosrun rpg_open_remode all_tests
 
-You can now run REMODE on the test data. Specify the path to the test data:
-
-    export RMD_TEST_DATA_PATH=$MY_WORKSPACE/rpg_open_remode/test_data
-
+## Run REMODE on the synthetic dataset
+### Run without ROS
 In case you did not build the ROS node, just execute the following:
 
     cd $MY_WORKSPACE/rpg_open_remode/bin
     ./dataset_main
     
+### Run with ROS
 For the ROS build, a launch file is provided to start the REMODE ROS node. Update your ROS package path and launch the REMODE node:
 
     source $MY_CATKIN_WORKSPACE/devel/setup.zsh

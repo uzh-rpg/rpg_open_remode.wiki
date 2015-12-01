@@ -84,3 +84,7 @@ Play the dataset in the `px4_2_fly_over_debris.bag` file (the test bag file you 
 You should be able to see in RVIZ the images from the camera (mounted down-looking on a micro aerial vehicle), the image features tracked by SVO to estimate the camera pose, the depth maps computed by REMODE and the accumulated point cloud.
 
 ![PX4-2 flying over debris](https://github.com/uzh-rpg/rpg_open_remode/blob/master/img/px4_2_fly_over_debris.png)
+
+The topic `/remode/convergence` shows the convergence status for the reference image: blue pixels identify converged measurements. You can display it by executing 
+
+    rosrun image_view image_view image:=/remode/convergence

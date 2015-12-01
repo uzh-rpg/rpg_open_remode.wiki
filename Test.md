@@ -30,7 +30,7 @@ In case you did not build the ROS node, just execute the following:
 For the ROS build, a launch file is provided to start the REMODE ROS node. Update your ROS package path and launch the REMODE node:
 
     source $MY_CATKIN_WORKSPACE/devel/setup.zsh
-    roslaunch open_remode dataset.launch
+    roslaunch rpg_open_remode dataset.launch
 
 The REMODE node publishes the resulting depthmap as a 32FC1 image. You can visualize it by running `image_view` and subscribing to the `remode/depth` topic:
 
@@ -42,7 +42,7 @@ A point cloud is also published for every reference frame. You can visualize it 
 
 A node is provided to publish the test dataset. Run it by executing
 
-    rosrun open_remode dataset_publisher
+    rosrun rpg_open_remode dataset_publisher
 
 The topic `/remode/convergence` shows the convergence status for the reference image: blue pixels identify converged measurements. You can display it by executing 
 

@@ -30,7 +30,7 @@ Start the camera stream, run and initialize SVO (please refer to the SVO wiki ht
 
 Launch the REMODE node using a launch file containing the camera calibration parameters. For instance:
 
-    roslaunch open_remode bluefox_25001262.launch
+    roslaunch rpg_open_remode bluefox_25001262.launch
 
 You can refer to the file `launch/bluefox_25001262.launch` for an example of launch file. The following camera parameters are required in order to execute REMODE. Please replace the values with the result of your camera calibration. The parameters are consistent with the OpenCV format http://docs.opencv.org/2.4/doc/tutorials/calib3d/camera_calibration/camera_calibration.html:
 
@@ -73,7 +73,7 @@ Launch SVO with the proper parameters
 
 Launch REMODE
 
-    roslaunch open_remode px4_2.launch
+    roslaunch rpg_open_remode px4_2.launch
 
 Run RVIZ
 

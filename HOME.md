@@ -7,7 +7,7 @@
 
 ### Running REMODE
 
-* [Run on the test dataset](wiki/Test)
+* [Run on the test dataset](wiki/Test-REMODE)
 * [Run using SVO](wiki/Run-Using-SVO)
 
 ### More
